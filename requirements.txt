@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+pymupdf
+qdrant-client
+httpx
+python-multipart
+tiktoken

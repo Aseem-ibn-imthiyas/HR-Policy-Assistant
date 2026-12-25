@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+.venv313/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local databases and vector storage
+storage/
+
+# Logs
+*.log
+
+# Test and development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local evaluation outputs
+evaluate_50_questions.py
+hr_policy_assistant_50_question_evaluation.csv
+hr_policy_assistant_50_question_results.csv
